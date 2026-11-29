@@ -72,22 +72,12 @@ function Contact() {
               />
               </Box>
 
-              <Typography
-              sx={{
-                  fontWeight: 700,
-                  fontSize: { xs: '1.25rem', md: '1.75rem' },
-                  color: '#744A68',
-                  mb: 4,
-              }}
-              >
-                Get In Touch
-              </Typography>
-
               <Box component="form"
               onSubmit={handleSubmit}
               sx={{
                 maxWidth: '680px',
                 mx: 'auto',
+                mt: 3.5,
                 backgroundColor: '#FAF7ED',
                 border: '1px solid rgba(74, 18, 64, 0.18)',
                 borderTop: '4px solid #4A1240',
