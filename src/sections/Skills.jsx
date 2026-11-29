@@ -34,7 +34,7 @@ function Skills() {
   return (
     <Box component="section" id="skills" sx={{ minHeight: 'calc(100vh - 80px)', display: 'flex', alignItems: 'flex-start', scrollMarginTop: '80px', pt: { xs: 8, md: 8 }, pb: { xs: 8, md: 6 } }}>
       <Container maxWidth="lg">
-        <Box sx={{ display: 'flex', alignItems: 'center', gap: 2 }}>
+        <Box sx={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 2 }}>
           <Box
             sx={{
               width: '60px',
@@ -71,7 +71,8 @@ function Skills() {
             fontWeight: 700,
             fontSize: { xs: '1.25rem', md: '1.75rem' },
             color: '#744A68',
-            mb: 4,
+            textAlign: 'center',
+            mb: { xs: 4, md: 5 },
           }}
         >
           Skills & Tools

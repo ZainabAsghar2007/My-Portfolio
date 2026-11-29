@@ -6,8 +6,8 @@ function About() {
   return (
     <Box component="section" id="about" sx={{ minHeight: 'calc(100vh - 80px)', display: 'flex', alignItems: 'flex-start', scrollMarginTop: '80px', pt: { xs: 8, md: 8 }, pb: { xs: 8, md: 6 } }}>
         <Container maxWidth="lg" >
-            <Box sx={{mb:3}}>
-              <Box sx={{display: 'flex', alignItems: 'center', gap: 2}}>
+            <Box sx={{ mb: { xs: 4, md: 5 }, textAlign: 'center' }}>
+              <Box sx={{display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 2}}>
                   <Box sx={{
                     width: '60px',
                     height: '7px',
@@ -40,7 +40,7 @@ function About() {
                         fontWeight: 700,
                         fontSize: {xs: '1.25rem', md: '1.75rem'},
                         color: '#744A68',
-                        
+                        mb: 1,
                     }}
                 >
                     Get to know me
@@ -54,7 +54,28 @@ function About() {
                   justifyContent: 'space-between',
                   gap: { xs: 4, md: 6 },
                   }}>
-                <Typography sx={{color: 'text.primary', lineHeight: 1.8, mb: 2, width: '45%', fontWeight: 500, fontSize: {xs: '1rem', md: '1.2rem'}, width: { xs: '100%', md: '50%' }}}>
+                    
+                <Box sx={{ width: { xs: '100%', md: '50%' } }}>
+                  <Typography
+                    variant="h5"
+                    sx={{
+                      fontWeight: 700,
+                      color: '#281726',
+                      mb: 1.5,
+                      fontSize: { xs: '1.25rem', md: '1.5rem' },
+                    }}
+                  >
+                    A Little About Me
+                  </Typography>
+
+                  <Typography
+                    sx={{
+                      color: 'text.primary',
+                      lineHeight: 1.85,
+                      fontWeight: 500,
+                      fontSize: { xs: '1rem', md: '1.12rem' },
+                    }}
+                  >
                     I'm pursuing a degree in Computer Science, building a strong foundation
                     in structured programming, problem-solving, and core software principles.
                     I like learning how systems work under the hood before putting pieces
@@ -63,9 +84,10 @@ function About() {
                     In frontend development, I focus on building clean, responsive interfaces with React,
                     JavaScript, and Material UI. I care deeply about layout clarity, smooth interactions,
                     and small visual details that make an interface feel effortless to use.
-                </Typography>
+                  </Typography>
+                </Box>
                 
-                <Stack direction={{ xs: 'column', sm: 'row', md: 'column' }} spacing={{ xs: 3, sm: 3, md: 4 }} sx={{ width: { xs: '100%', md: '50%' },maxWidth: { md: '500px' }, mt: { xs: 0, md: -12 } }}>
+                <Stack direction={{ xs: 'column', sm: 'row', md: 'column' }} spacing={{ xs: 3, sm: 3, md: 4 }} sx={{ width: { xs: '100%', md: '50%' },maxWidth: { md: '500px' } }}>
                   <Card
                     elevation={0}
                     sx={{

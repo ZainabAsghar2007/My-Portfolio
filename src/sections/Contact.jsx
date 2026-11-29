@@ -38,9 +38,9 @@ function Contact() {
   };
 
   return (
-    <Box component="section" id="contact" sx={{py: { xs: 8, md: 10 }}}>
+    <Box component="section" id="contact" sx={{ scrollMarginTop: '80px', pt: { xs: 5, md: 5 }, pb: { xs: 5, md: 6 } }}>
       <Container maxWidth="lg">
-          <Box sx={{ display: 'flex', alignItems: 'center', gap: 2 }}>
+          <Box sx={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 2 }}>
               <Box
                   sx={{
                   width: '60px',
@@ -73,18 +73,18 @@ function Contact() {
               </Box>
 
               <Box component="form"
-              onSubmit={handleSubmit}
-              sx={{
-                maxWidth: '680px',
-                mx: 'auto',
-                mt: 3.5,
-                backgroundColor: '#FAF7ED',
-                border: '1px solid rgba(74, 18, 64, 0.18)',
-                borderTop: '4px solid #4A1240',
-                borderRadius: 3,
-                p: { xs: 3, md: 4.5 }
-              }}>
-                <Stack spacing={2.5}>
+                onSubmit={handleSubmit}
+                sx={{
+                  maxWidth: '600px',
+                  mx: 'auto',
+                  mt: 3,
+                  backgroundColor: '#FAF7ED',
+                  border: '1px solid rgba(74, 18, 64, 0.18)',
+                  borderTop: '4px solid #4A1240',
+                  borderRadius: 3,
+                  p: { xs: 2.5, md: 3.5 }
+                }}>
+                <Stack spacing={2}>
                   <Box sx={{display: 'grid', gridTemplateColumns: { xs: '1fr', sm: '1fr 1fr' }, gap: 2.5}}>
                     <Box>
                       <Typography sx={{ fontWeight: 600, fontSize: '0.85rem', color: '#281726', mb: 0.8 }}>
@@ -112,7 +112,7 @@ function Contact() {
                     <Typography sx={{fontWeight: 600, fontSize: '0.85rem', color: '#281726', mb: 0.8}}>
                       Message
                     </Typography>
-                    <TextField fullWidth multiline name="message" value={formData.message} onChange={handleChange} placeholder="Type your message here" rows={4} required autoComplete="off" />
+                    <TextField fullWidth multiline name="message" value={formData.message} onChange={handleChange} placeholder="Type your message here" rows={3} required autoComplete="off" />
                   </Box>
 
                   <Button
@@ -138,7 +138,7 @@ function Contact() {
                 </Stack>
               </Box>
 
-              <Stack spacing={2} direction="row" sx={{justifyContent: 'center', mt: 5}}>
+              <Stack spacing={2} direction="row" sx={{ justifyContent: 'center', mt: 3.5 }}>
                     <IconButton
                       component="a"
                       href='mailto:zainab.asgharkhan2007@gmail.com'
