@@ -32,7 +32,7 @@ const skillsData = [
 
 function Skills() {
   return (
-    <Box component="section" id="skills" sx={{py: { xs: 8, md: 10 }}}>
+    <Box component="section" id="skills" sx={{ minHeight: 'calc(100vh - 80px)', display: 'flex', alignItems: 'flex-start', scrollMarginTop: '80px', pt: { xs: 8, md: 8 }, pb: { xs: 8, md: 6 } }}>
       <Container maxWidth="lg">
         <Box sx={{ display: 'flex', alignItems: 'center', gap: 2 }}>
           <Box

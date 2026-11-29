@@ -4,7 +4,7 @@ import AutoStoriesIcon from '@mui/icons-material/AutoStories';
 
 function About() {
   return (
-    <Box component="section" id="about" sx={{py: { xs: 10, md: 12 }}}>
+    <Box component="section" id="about" sx={{ minHeight: 'calc(100vh - 80px)', display: 'flex', alignItems: 'flex-start', scrollMarginTop: '80px', pt: { xs: 8, md: 8 }, pb: { xs: 8, md: 6 } }}>
         <Container maxWidth="lg" >
             <Box sx={{mb:3}}>
               <Box sx={{display: 'flex', alignItems: 'center', gap: 2}}>
@@ -65,7 +65,7 @@ function About() {
                     and small visual details that make an interface feel effortless to use.
                 </Typography>
                 
-                <Stack direction={{ xs: 'column', sm: 'row', md: 'column' }} spacing={{ xs: 3, sm: 3, md: 4 }} sx={{ width: { xs: '100%', md: '50%' },maxWidth: { md: '500px' }, mt: { xs: 0, md: -9 } }}>
+                <Stack direction={{ xs: 'column', sm: 'row', md: 'column' }} spacing={{ xs: 3, sm: 3, md: 4 }} sx={{ width: { xs: '100%', md: '50%' },maxWidth: { md: '500px' }, mt: { xs: 0, md: -12 } }}>
                   <Card
                     elevation={0}
                     sx={{
