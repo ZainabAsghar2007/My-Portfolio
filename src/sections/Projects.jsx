@@ -14,7 +14,7 @@ const projectsData = [
       'An interactive digital library to organize, search, and track reading progress with clean book cards, status filters, and persistent storage.',
     icon: AutoStoriesIcon,
     tech: ['React', 'JavaScript', 'CSS3'],
-    githubUrl: 'https://github.com/ZainabAsghar2007',
+    githubUrl: 'https://github.com/ZainabAsghar2007/react-book-library',
   },
   {
     id: 2,
@@ -24,7 +24,7 @@ const projectsData = [
       'A responsive two-player browser game featuring real-time win/draw detection, turn indicators, score tracking, and instant board reset.',
     icon: SportsEsportsIcon,
     tech: ['React', 'JavaScript', 'CSS3'],
-    githubUrl: 'https://github.com/ZainabAsghar2007',
+    githubUrl: 'https://github.com/ZainabAsghar2007/react-tic-tac-toe',
   },
   {
     id: 3,
@@ -34,7 +34,7 @@ const projectsData = [
       'A warm, modern cafe website showcasing specialty brews, menu highlights, and smooth responsive layouts across mobile and desktop screens.',
     icon: CoffeeMakerIcon,
     tech: ['JavaScript', 'HTML5', 'CSS3'],
-    githubUrl: 'https://github.com/ZainabAsghar2007',
+    githubUrl: 'https://github.com/ZainabAsghar2007/Coffee-Website',
   },
 ];
 
