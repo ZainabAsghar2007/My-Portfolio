@@ -87,32 +87,32 @@ function Contact() {
                 <Stack spacing={2}>
                   <Box sx={{display: 'grid', gridTemplateColumns: { xs: '1fr', sm: '1fr 1fr' }, gap: 2.5}}>
                     <Box>
-                      <Typography sx={{ fontWeight: 600, fontSize: '0.85rem', color: '#281726', mb: 0.8 }}>
+                      <Typography component="label" htmlFor="contact-name" sx={{ fontWeight: 600, fontSize: '0.85rem', color: '#281726', mb: 0.8 }}>
                         Name
                       </Typography>
-                      <TextField fullWidth name="name" value={formData.name} onChange={handleChange} placeholder="Your Name" size="small" required autoComplete="off" />
+                      <TextField fullWidth name="name" id="contact-name" value={formData.name} onChange={handleChange} placeholder="Your Name" size="small" required autoComplete="off" />
                     </Box>
 
                     <Box>
-                      <Typography sx={{ fontWeight: 600, fontSize: '0.85rem', color: '#281726', mb: 0.8 }}>
+                      <Typography component="label" htmlFor="contact-email" sx={{ fontWeight: 600, fontSize: '0.85rem', color: '#281726', mb: 0.8 }}>
                         Email
                       </Typography>
-                      <TextField fullWidth name="email" value={formData.email} onChange={handleChange} placeholder="you@example.com" size="small" type="email" required autoComplete="off" />
+                      <TextField fullWidth name="email" id="contact-email" value={formData.email} onChange={handleChange} placeholder="you@example.com" size="small" type="email" required autoComplete="off" />
                     </Box>
                   </Box>
 
                   <Box>
-                      <Typography sx={{ fontWeight: 600, fontSize: '0.85rem', color: '#281726', mb: 0.8 }}>
+                      <Typography component="label" htmlFor="contact-subject" sx={{ fontWeight: 600, fontSize: '0.85rem', color: '#281726', mb: 0.8 }}>
                         Subject
                       </Typography>
-                      <TextField fullWidth name="subject" value={formData.subject} onChange={handleChange} placeholder="How can I help you?" size="small" autoComplete="off" />
+                      <TextField fullWidth name="subject" id="contact-subject" value={formData.subject} onChange={handleChange} placeholder="How can I help you?" size="small" autoComplete="off" />
                   </Box>
 
                   <Box>
-                    <Typography sx={{fontWeight: 600, fontSize: '0.85rem', color: '#281726', mb: 0.8}}>
+                    <Typography component="label" htmlFor="contact-message" sx={{fontWeight: 600, fontSize: '0.85rem', color: '#281726', mb: 0.8}}>
                       Message
                     </Typography>
-                    <TextField fullWidth multiline name="message" value={formData.message} onChange={handleChange} placeholder="Type your message here" rows={3} required autoComplete="off" />
+                    <TextField fullWidth multiline name="message" id="contact-message" value={formData.message} onChange={handleChange} placeholder="Type your message here" rows={3} required autoComplete="off" />
                   </Box>
 
                   <Button
